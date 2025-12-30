@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".GroupByActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp">
+
+        </TextView>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ..Group By Clause..  "
+                android:textSize="20sp"
+                android:background="#F43D7B"
+                android:textColor="#fff"
+                android:textStyle="bold">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ The MYSQL GROUP BY Clause is used to collect data from multiple records and group the result by one or more column. It is generally used in a SELECT statement.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ You can also use some aggregate functions like COUNT, SUM, MIN, MAX, AVG etc. on the grouped column. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ The GROUP BY statement groups rows that have the same values">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ It helps to reduce the number of rows in the output table and summarize data.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:text="~ It allows for grouping based on multiple columns.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="Syntax :- ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="mysql> SELECT expression1, expression2, ... expression_n,aggregate_function (expression) FROM tables [WHERE conditions] GROUP BY expression1, expression2, ... expression_n;  ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="Parameters :- ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="1) expression1, expression2, ... :-  It specifies the expressions that are not encapsulated within an aggregate function and must be included in the GROUP BY clause.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="2) aggregate_function :- It specifies a function such as SUM, COUNT, MIN, MAX, or AVG etc. tables: It specifies the tables, from where you want to retrieve the records. There must be at least one table listed in the FROM clause.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#090808"
+                android:layout_marginTop="10dp"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="3) WHERE conditions :- It is optional. It specifies the conditions that must be fulfilled for the records to be selected.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:text="Example :- ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="1) MySQL GROUP BY Clause with COUNT function">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="mysql> SELECT address, COUNT(*) FROM Employee GROUP BY address;   ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="2) MySQL GROUP BY Clause with SUM function">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="mysql> SELECT emp_name, SUM(working_hours) FROM Employee GROUP BY emp_name;  ">
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="3) MySQL GROUP BY Clause with AVG function">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="mysql> SELECT emp_name, AVG(working_hours) FROM employee GROUP BY emp_name;  ">
+
+            </TextView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

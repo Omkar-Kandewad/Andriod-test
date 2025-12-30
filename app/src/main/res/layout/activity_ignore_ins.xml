@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".IgnoreInsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp"/>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ..INSERT INGORE..  "
+                android:textSize="20sp"
+                android:background="#F43D7B"
+                android:textColor="#fff"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ Insert Ignore statement in MySQL has a special feature that ignores the invalid rows whenever we are inserting single or multiple rows into a table. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ When we try to insert a duplicate record into a table with a primary key column, it produces an error message. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ However, if we use the INSERT IGNORE statement to add duplicate rows into a table with a primary key column, MySQL does not produce any error. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ This statement is preferred when we are trying to insert records in bulk, and resulting errors can interrupt the execution process.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="Syntax :- ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text=" mysql> INSERT IGNORE INTO table_name (column_names) VALUES ( value_list), ( value_list) .....;  ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="Example :- ">
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text=" mysql> INSERT IGNORE INTO Student(Stud_ID,Name,Email,City)VALUES(4,'Donald','donald@javatpoint.com','New York'),(5,'Joseph','Joseph@javatpoint.com','Chicago'); ">
+
+            </TextView>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

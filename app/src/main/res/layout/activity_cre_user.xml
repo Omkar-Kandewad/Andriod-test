@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".CreUserActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp">
+
+        </TextView>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="...Create User..  "
+                android:textSize="20sp"
+                android:background="#F43D7B"
+                android:textColor="#fff"
+                android:textStyle="bold">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ The MySQL user is a record in the USER table of the MySQL server that contains the login information, account privileges, and the host information for MySQL account.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ It is essential to create a user in MySQL for accessing and managing the databases.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ It provides authentication, SSL/TLS, resource-limit, role, and password management properties for the new accounts.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ It also enables us to control the accounts that should be initially locked or unlocked.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ If you want to use the Create User, it is required to have a global privilege of Create User statement or the INSERT privilege for the MySQL system schema.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ When you create a user that already exists, it gives an error. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="Syntax :- "/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ The following syntax is used to create a user in the database server.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="     mysql>CREATE USER [IF NOT EXISTS] account_name IDENTIFIED BY 'password';  ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:text="Example :- "/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="    mysql> CREATE USER IF NOT EXISTS adam@localhost IDENTIFIED BY 'jtp123456';  ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="~ Execute the following command to show all users in the current MySQL server.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#090808"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="    mysql> select user from mysql.user;  ">
+
+            </TextView>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

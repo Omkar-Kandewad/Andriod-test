@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".OrderByActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp">
+
+        </TextView>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ..Order By Clause..  "
+                android:textSize="20sp"
+                android:background="#F43D7B"
+                android:textColor="#fff"
+                android:textStyle="bold">
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ The MYSQL ORDER BY Clause is used to sort the records in ascending or descending order. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ ASC :- It is optional. It sorts the result set in ascending order by expression (default, if no modifier is provider).">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#090808"
+                android:text="~ DESC: It is also optional. It sorts the result set in descending order by expression.">
+
+            </TextView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Syntax :- "
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:textSize="16sp">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="mysql> SELECT expressions FROM tables [WHERE conditions] ORDER BY expression [ ASC | DESC ];  ">
+
+            </TextView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Parameters :- "
+                android:textColor="#FF9800"
+                android:textSize="16sp"
+                android:textStyle="bold">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#090808"
+                android:layout_marginTop="15dp"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="1) expressions: It specifies the columns that you want to retrieve.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Example :- "
+                android:layout_marginTop="20dp"
+                android:textColor="#FF9800"
+                android:textSize="16sp"
+                android:textStyle="bold">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="1) If you use MySQL ORDER BY clause without specifying the ASC and DESC modifier then by default you will get the result in ascending order.">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:text="mysql> SELECT * FROM Employee WHERE address = 'Lucknow' ORDER BY employee_name;  ">
+
+            </TextView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="2) example to retrieve the data in ascending order. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:text="mysql> SELECT * FROM Employee WHERE address = 'Lucknow' ORDER BY employee_name ASC;  ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="3) example to retrieve the data in descending order. ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:text="mysql> SELECT * FROM Employee WHERE address = 'Lucknow' ORDER BY employee_name DESC;     ">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:text="4) using both Asc and Desc Attribute">
+
+            </TextView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:textColor="#090808"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:text="mysql> SELECT employee_name, address FROM Employee WHERE officer_id > 5 ORDER BY officer_name DESC, address ASC;  ">
+
+            </TextView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

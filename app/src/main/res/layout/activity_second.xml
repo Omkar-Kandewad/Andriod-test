@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".secondActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/second"
+        android:background="#CCCCFF">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@mipmap/sql"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="18dp"
+                android:id="@+id/first"
+                android:scaleType="fitStart">
+
+            </ImageView>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="70dp"
+                android:text="SQL TEMPLATE"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:padding="17dp"
+                android:textColor="#0B0B0B"
+                android:layout_toRightOf="@+id/first"
+                >
+
+            </TextView>
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:id="@+id/temp1"
+        android:layout_below="@+id/second">
+
+    </View>
+
+      <LinearLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="40dp"
+          android:layout_centerVertical="true"
+          android:layout_centerHorizontal="true"
+          android:layout_below="@id/temp1"
+          android:id="@+id/temp"
+          android:orientation="vertical">
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:layout_below="@id/temp"
+           android:gravity="center"
+           android:id="@+id/l1"
+           android:padding="10dp">
+
+
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:text="Tutorial"
+                android:textStyle="bold"
+                android:textColor="#0B0B0B"
+                android:id="@+id/tuto"
+                android:backgroundTint="#CCCCFF"
+                android:layout_marginRight="10dp">
+
+            </Button>
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:text="Management"
+                android:textStyle="bold"
+                android:backgroundTint="#CCCCFF"
+                android:textColor="#0B0B0B"
+                android:id="@+id/mng">
+
+            </Button>
+       </LinearLayout>
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:gravity="center"
+           android:layout_below="@id/l1"
+           android:id="@+id/l2"
+           android:padding="10dp">
+           <Button
+               android:layout_width="150dp"
+               android:layout_height="wrap_content"
+               android:text="Database"
+               android:backgroundTint="#CCCCFF"
+               android:textStyle="bold"
+               android:textColor="#0B0B0B"
+               android:id="@+id/datab"
+               android:layout_marginRight="10dp">
+
+           </Button>
+
+           <Button
+               android:layout_width="150dp"
+               android:layout_height="wrap_content"
+               android:text="Table-Views"
+               android:textStyle="bold"
+               android:backgroundTint="#CCCCFF"
+               android:textColor="#0B0B0B"
+               android:id="@+id/table">
+
+           </Button>
+
+
+       </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_below="@id/l2"
+                android:id="@+id/l3"
+                android:padding="10dp">
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Quries"
+                    android:textStyle="bold"
+                    android:backgroundTint="#CCCCFF"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/que"
+                    android:layout_marginRight="10dp">
+
+                </Button>
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Indexes"
+                    android:backgroundTint="#CCCCFF"
+                    android:textStyle="bold"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/ind">
+
+                </Button>
+
+            </LinearLayout>
+
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:gravity="center"
+              android:id="@+id/l4"
+              android:layout_below="@id/l3"
+              android:padding="10dp">
+              <Button
+                  android:layout_width="150dp"
+                  android:layout_height="wrap_content"
+                  android:text="Clauses"
+                  android:backgroundTint="#CCCCFF"
+                  android:textStyle="bold"
+                  android:textColor="#0B0B0B"
+                  android:id="@+id/clau"
+                  android:layout_marginRight="10dp">
+
+              </Button>
+
+              <Button
+                  android:layout_width="150dp"
+                  android:layout_height="wrap_content"
+                  android:text="Privileges"
+                  android:backgroundTint="#CCCCFF"
+                  android:textStyle="bold"
+                  android:textColor="#0B0B0B"
+                  android:id="@+id/pri">
+
+              </Button>
+
+
+          </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/l4"
+                android:id="@+id/l5"
+                android:gravity="center"
+                android:padding="10dp">
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Conditions"
+                    android:textStyle="bold"
+                    android:backgroundTint="#CCCCFF"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/cond"
+                    android:layout_marginRight="10dp">
+
+                </Button>
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Joins"
+                    android:backgroundTint="#CCCCFF"
+                    android:textStyle="bold"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/join">
+
+                </Button>
+
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/l5"
+                android:gravity="center"
+                android:id="@+id/l6"
+                android:padding="10dp">
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Keys"
+                    android:backgroundTint="#CCCCFF"
+                    android:textStyle="bold"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/key"
+                    android:layout_marginRight="10dp">
+
+                </Button>
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Triggers"
+                    android:backgroundTint="#CCCCFF"
+                    android:textStyle="bold"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/trigger">
+
+                </Button>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/l6"
+                android:gravity="center"
+                android:id="@+id/l7"
+                android:padding="10dp">
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="Functions"
+                    android:backgroundTint="#CCCCFF"
+                    android:textStyle="bold"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/fun"
+                    android:layout_marginRight="10dp">
+
+                </Button>
+
+                <Button
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#CCCCFF"
+                    android:text="Misc"
+                    android:textStyle="bold"
+                    android:textColor="#0B0B0B"
+                    android:id="@+id/misc">
+
+                </Button>
+
+
+            </LinearLayout>
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_below="@id/l7"
+              android:gravity="center"
+              android:id="@+id/l8"
+              android:padding="10dp">
+              <Button
+                  android:layout_width="150dp"
+                  android:layout_height="wrap_content"
+                  android:text="MORE INFORMATION"
+                  android:backgroundTint="#CCCCFF"
+                  android:textStyle="bold"
+                  android:textColor="#0B0B0B"
+                  android:id="@+id/more"
+                  android:layout_marginRight="10dp">
+
+              </Button>
+
+              <Button
+                  android:layout_width="150dp"
+                  android:layout_height="wrap_content"
+                  android:backgroundTint="#CCCCFF"
+                  android:text="INTERVIEW QUESTIONS"
+                  android:textStyle="bold"
+                  android:textColor="#0B0B0B"
+                  android:id="@+id/Inter">
+
+              </Button>
+          </LinearLayout>
+              <LinearLayout
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_below="@id/l8"
+                  android:gravity="center"
+                  android:id="@+id/l9"
+                  android:padding="10dp">
+
+                  <Button
+                      android:layout_width="150dp"
+                      android:layout_height="wrap_content"
+                      android:text="QUIZ"
+                      android:backgroundTint="#CCCCFF"
+                      android:textStyle="bold"
+                      android:textColor="#0B0B0B"
+                      android:id="@+id/Quiz"
+                      android:layout_marginRight="10dp">
+
+                  </Button>
+                  <Button
+                      android:layout_width="150dp"
+                      android:layout_height="wrap_content"
+                      android:backgroundTint="#CCCCFF"
+                      android:text="JOBS"
+                      android:textStyle="bold"
+                      android:textColor="#0B0B0B"
+                      android:id="@+id/job">
+
+                  </Button>
+
+          </LinearLayout>
+      </LinearLayout>
+
+</RelativeLayout>

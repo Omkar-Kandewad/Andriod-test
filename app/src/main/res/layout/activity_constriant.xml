@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".ConstriantActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp"/>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="  ..CONSTRIANT..  "
+        android:textSize="20sp"
+        android:background="#F43D7B"
+        android:textColor="#fff"
+        android:textStyle="bold"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textColor="#090808"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:text="~ The constraint in MySQL is used to specify the rule that allows or restricts what values/data will be stored in the table. ">
+
+    </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ They provide a suitable method to ensure data accuracy and integrity inside the table.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It also helps to limit the type of data that will be inserted inside the table.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="--> Types of MySQL Constraints">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="1.Column Level Constraints:">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ These constraints are applied only to the single column that limits the type of particular column data.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="2.Table Level Constraints:">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ These constraints are applied to the entire table that limits the type of data for the whole table.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="--> How to create constraints in MySQL">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ We can define the constraints during a table created by using the CREATE TABLE statement.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="--> SYNTAX: ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql>CREATE TABLE new_table_name (col_name1 datatype constraint, col_name2 datatype constraint,col_name3 datatype constraint, .........);  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="1. NOT NULL CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ This constraint specifies that the column cannot have NULL or empty values. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The below statement creates a table with NOT NULL constraint.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE TABLE Student(Id INTEGER, LastName TEXT NOT NULL, FirstName TEXT NOT NULL, City VARCHAR(35));  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="2. UNIQUE CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ This constraint ensures that all values inserted into the column will be unique.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It means a column cannot stores duplicate values. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ MySQL allows us to use more than one column with UNIQUE constraint in a table.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The below statement creates a table with a UNIQUE constraint:">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE TABLE ShirtBrands(Id INTEGER, BrandName VARCHAR(40) UNIQUE, Size VARCHAR(30));  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="3. CHECK CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It controls the value in a particular column.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It ensures that the inserted value in a column must be satisfied with the given condition.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  For example, the following statement creates a table 'Persons' that contains CHECK constraint on the 'Age' column.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE TABLE Persons (ID int NOT NULL, Name varchar(45) NOT NULL, Age int CHECK (Age>=18));   ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="4. DEFAULT CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ This constraint is used to set the default value for the particular column where we have not specified any value.   ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  It means the column must contain a value, including NULL.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  For example, the following statement creates a table 'Persons' that contains DEFAULT constraint on the 'City' column. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE TABLE Persons (ID int NOT NULL, Name varchar(45) NOT NULL, Age int, City varchar(25) DEFAULT 'New York');    ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="5. PRIMARY KEY">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~This constraint is used to identify each record in a table uniquely.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~   If the column contains primary key constraints, then it cannot be null or empty.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~   A table may have duplicate columns, but it can contain only one primary key. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It always contains unique value into a column.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql>CREATE TABLE Persons (ID int NOT NULL PRIMARY KEY,Name varchar(45) NOT NULL,Age int,City varchar(25));      ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="6. AUTO_INCREMENT CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ This constraint automatically generates a unique number whenever we insert a new record into the table.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ Generally, we use this constraint for the primary key field in a table.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  We can understand it with the following example where the id column going to be auto-incremented in the Animal table: ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE TABLE Animals( id int NOT NULL AUTO_INCREMENT, name CHAR(30) NOT NULL, PRIMARY KEY (id));       ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="7. ENUM CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The ENUM data type in MySQL is a string object.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It allows us to limit the value chosen from a list of permitted values in the column specification at the time of table creation.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  It is short for enumeration, which means that each column may have one of the specified possible values.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE TABLE Shirts ( id INT PRIMARY KEY AUTO_INCREMENT, name VARCHAR(35), size ENUM('small', 'medium', 'large', 'x-large'));         ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="8. INDEX CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ This constraint allows us to create and retrieve values from the table very quickly and easily.   ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ An index can be created using one or more than one column.   ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  SYNTAX  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> CREATE INDEX idx_name ON Shirts(name);          ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="9. FOREIGN KEY CONSTRIANT">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ This constraint is used to link two tables together. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  It is also known as the referencing key.  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~  A foreign key column matches the primary key field of another table. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It means a foreign key field in one table refers to the primary key field of another table.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ Let us consider the structure of these tables: Persons and Orders.       ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="Table: Persons ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql>CREATE TABLE Persons (Person_ID int NOT NULL PRIMARY KEY, Name varchar(45) NOT NULL, Age int, City varchar(25));  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="Table: Orders ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql>CREATE TABLE Orders ( Order_ID int NOT NULL PRIMARY KEY, Order_Num int NOT NULL, Person_ID int, FOREIGN KEY (Person_ID) REFERENCES Persons(Person_ID));    ">
+
+        </TextView>
+</LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/k3"
+    tools:context=".signActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/second"
+        android:background="#CCCCFF">
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@mipmap/sql"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="18dp"
+            android:id="@+id/first"
+            android:scaleType="fitStart">
+
+        </ImageView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"
+            android:text="REGISTER"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            android:padding="17dp"
+            android:textColor="#0B0B0B"
+            android:layout_toRightOf="@+id/first">
+
+        </TextView>
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:id="@+id/temp1"
+        android:layout_below="@+id/second">
+
+    </View>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REGISTER"
+                android:textSize="30dp"
+                android:textStyle="bold"
+                android:textColor="#4F9CBF">
+
+            </TextView>
+
+            <EditText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="Enter Username          "
+                android:layout_marginTop="30dp"
+                android:id="@+id/username"
+                android:textColor="#070606"
+                android:textColorHint="#99ABB3"
+                >
+
+            </EditText>
+            <EditText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/password"
+                android:textColor="#070606"
+                android:textColorHint="#99ABB3"
+                android:hint="Enter Password           ">
+
+            </EditText>
+            <EditText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColorHint="#99ABB3"
+                android:id="@+id/repassword"
+                android:textColor="#070606"
+                android:hint="Enter Repassword       ">
+
+            </EditText>
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="RESISTER"
+                android:id="@+id/resister"
+                android:background="#CCCCFF">
+
+            </Button>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

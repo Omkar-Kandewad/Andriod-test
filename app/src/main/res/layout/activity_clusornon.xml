@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".clusornonActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp">
+
+        </TextView>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="  ..NON-CLUSTERED..  "
+        android:textSize="20sp"
+        android:background="#F43D7B"
+        android:textColor="#fff"
+        android:textStyle="bold">
+
+    </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The indexes other than PRIMARY indexes (clustered indexes) called a non-clustered index. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The non-clustered indexes are also known as secondary indexes.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The non-clustered index and table data are both stored in different places. It is not able to sort (ordering) the table data.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The non-clustered indexing is the same as a book where the content is written in one place, and the index is at a different place. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ A non-clustered index always contains an index id>0.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ A table can contain one or more than a non-clustered index.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It can work with unique constraints that act as a composite key.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:text="* CHARACTERISTICS :- "/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It stores only key values.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It allows accessing secondary data that has pointers to the physical rows.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It helps in the operation of an index scan and seeks.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ The non-clustered index row stores the value of a non-clustered key and row locator.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ A table can contain one or more than one non-clustered index.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:text="~ Examples :- "/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/scr7"
+            android:layout_marginTop="15dp"
+            android:scaleType="fitXY"/>
+    </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

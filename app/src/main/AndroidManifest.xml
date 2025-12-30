@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"></uses-permission>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/sql"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/sql"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.God"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".QuiztestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".jointestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".condtestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DBtestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".trigertestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".priviitestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MistestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManagetestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TutorialtestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".keytestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".clausetestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".QueriestestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TabletestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".indextesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".signActivity"
+            android:exported="false" />
+        <activity
+            android:name=".loginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".CsvMainActivity2"
+            android:exported="false"
+            android:label="IMPORT CSV FILE" />
+        <activity
+            android:name=".ChangestoengActivity"
+            android:exported="false"
+            android:label="CHANGE STORAGE ENGINE" />
+        <activity
+            android:name=".TablecsvActivity"
+            android:exported="false"
+            android:label="EXPORT TABLE TO CSV" />
+        <activity
+            android:name=".CommentActivity"
+            android:exported="false"
+            android:label="MYSQL COMMENTS" />
+        <activity
+            android:name=".RankfunActivity"
+            android:exported="false"
+            android:label="MYSQL RANKING FUNCTIONS" />
+        <activity
+            android:name=".CastActivity"
+            android:exported="false"
+            android:label="MYSQL CASE" />
+        <activity
+            android:name=".datetimeActivity"
+            android:exported="false"
+            android:label="MYSQL DATE AND TIME" />
+        <activity
+            android:name=".DelDupliActivity"
+            android:exported="false"
+            android:label="DELETE DUPLICATE RECORD" />
+        <activity
+            android:name=".FindDupliActivity"
+            android:exported="false"
+            android:label="FIND DUPLICATE RECORD" />
+        <activity
+            android:name=".ChangecoltyActivity"
+            android:exported="false"
+            android:label="CHANGE COLUMN TYPE" />
+        <activity
+            android:name=".CaseActivity"
+            android:exported="false"
+            android:label="MYSQL CASE" />
+        <activity
+            android:name=".NullifActivity"
+            android:exported="false"
+            android:label="MYSQL NULLIF()" />
+        <activity
+            android:name=".IfNullActivity"
+            android:exported="false"
+            android:label="MYSQL IFNULL()" />
+        <activity
+            android:name=".IfActivity"
+            android:exported="false"
+            android:label="MYSQL IF()" />
+        <activity
+            android:name=".ForeignActivity"
+            android:exported="false"
+            android:label="MYSQL FOREIGN KEY" />
+        <activity
+            android:name=".CompositeActivity"
+            android:exported="false"
+            android:label="MYSQL COMPOSITE KEY" />
+        <activity
+            android:name=".UniqueActivity"
+            android:exported="false"
+            android:label="MYSQL UNIQUE KEY" />
+        <activity
+            android:name=".primaryActivity"
+            android:exported="false"
+            android:label="MYSQL PRIMARY KEY" />
+        <activity
+            android:name=".ChangeActivity"
+            android:exported="false"
+            android:label="CHANGE USER PASSWORD " />
+        <activity
+            android:name=".ShoUserActivity"
+            android:exported="false"
+            android:label="MYSQL SHOW USERS" />
+        <activity
+            android:name=".DroUserActivity"
+            android:exported="false"
+            android:label="MYSQL DROP USER" />
+        <activity
+            android:name=".CreUserActivity"
+            android:exported="false"
+            android:label="MYSQL CREATE USER" />
+        <activity
+            android:name=".GrouConActivity"
+            android:exported="false"
+            android:label="MYSQL GROUP_CONCAT" />
+        <activity
+            android:name=".AggreFunActivity"
+            android:exported="false"
+            android:label="MYSQL AGGREGATE FUNCTION" />
+        <activity
+            android:name=".CountActivity"
+            android:exported="false"
+            android:label="MYSQL COUNT()" />
+        <activity
+            android:name=".MaxActivity"
+            android:exported="false"
+            android:label="MYSQL MAX()" />
+        <activity
+            android:name=".MinActivity"
+            android:exported="false"
+            android:label="MYSQL MIN()" />
+        <activity
+            android:name=".LastActivity"
+            android:exported="false"
+            android:label="MYSQL LAST()" />
+        <activity
+            android:name=".FirstActivity"
+            android:exported="false"
+            android:label="MYSQL FIRST()" />
+        <activity
+            android:name=".AvgActivity"
+            android:exported="false"
+            android:label="MYSQL AVG()" />
+        <activity
+            android:name=".SumActivity"
+            android:exported="false"
+            android:label="MYSQL SUM()" />
+        <activity
+            android:name=".LeftRightActivity"
+            android:exported="false"
+            android:label="LEFT JOIN vs RIGHT JOIN" />
+        <activity
+            android:name=".UnionJoinActivity"
+            android:exported="false"
+            android:label="UNION vs JOIN" />
+        <activity
+            android:name=".NaturalJoinActivity"
+            android:exported="false"
+            android:label="MYSQL NATURAL JOIN" />
+        <activity
+            android:name=".MysqlEquijoinActivity"
+            android:exported="false"
+            android:label="MYSQL EQUI JOIN" />
+        <activity
+            android:name=".UpdJoinActivity"
+            android:exported="false"
+            android:label="MYSQL UPDATE JOIN" />
+        <activity
+            android:name=".DeleteJoinActivity"
+            android:exported="false"
+            android:label="MYSQL DELETE JOIN" />
+        <activity
+            android:name=".SelfJoinActivity"
+            android:exported="false"
+            android:label="MYSQL SELF JOIN" />
+        <activity
+            android:name=".CrossJoinActivity"
+            android:exported="false"
+            android:label="MYSQL CROSS JOIN" />
+        <activity
+            android:name=".RightJoinActivity"
+            android:exported="false"
+            android:label="MYSQL RIGHT JOIN" />
+        <activity
+            android:name=".LeftJoinActivity"
+            android:exported="false"
+            android:label="MYSQL LEFT JOIN" />
+        <activity
+            android:name=".InnerJoinActivity"
+            android:exported="false"
+            android:label="MYSQL INNER JOIN" />
+        <activity
+            android:name=".MysqlJoinActivity"
+            android:exported="false"
+            android:label="MYSQL JOIN" />
+        <activity
+            android:name=".WhereActivity"
+            android:exported="false"
+            android:label="MYSQL WHERE" />
+        <activity
+            android:name=".HavingActivity"
+            android:exported="false"
+            android:label="MYSQL HAVING" />
+        <activity
+            android:name=".GroupByActivity"
+            android:exported="false"
+            android:label="MYSQL GROUP BY" />
+        <activity
+            android:name=".OrderByActivity"
+            android:exported="false"
+            android:label="MYSQL ORDER BY" />
+        <activity
+            android:name=".FromActivity"
+            android:exported="false"
+            android:label="MYSQL FROM" />
+        <activity
+            android:name=".DistinctActivity"
+            android:exported="false"
+            android:label="MYSQL DISTINCT" />
+        <activity
+            android:name=".TriAftDelActivity"
+            android:exported="false"
+            android:label="MYSQL AFTER DELETE TRIGGER" />
+        <activity
+            android:name=".TriBefDelActivity"
+            android:exported="false"
+            android:label="MYSQL BEFORE DELETE TRIGGER" />
+        <activity
+            android:name=".TriAftUpdActivity"
+            android:exported="false"
+            android:label="MYSQL AFTER UPDATE TRIGGER" />
+        <activity
+            android:name=".TriBefUpdActivity"
+            android:exported="false"
+            android:label="MYSQL BEFORE UPDATE TRIGGER" />
+        <activity
+            android:name=".TriBefInsActivity"
+            android:exported="false"
+            android:label="MYSQL BEFORE INSERT TRIGGER" />
+        <activity
+            android:name=".TriAftInsActivity"
+            android:exported="false"
+            android:label="MYSQL AFTER INSERT TRIGGER" />
+        <activity
+            android:name=".TriDroActivity"
+            android:exported="false"
+            android:label="MYSQL DROP TRIGGER" />
+        <activity
+            android:name=".TrishoActivity"
+            android:exported="false"
+            android:label="MYSQL SHOW TRIGGER" />
+        <activity
+            android:name=".TriCreActivity"
+            android:exported="false"
+            android:label="MYSQL CREATE TRIGGER" />
+        <activity
+            android:name=".TriActivity"
+            android:exported="false"
+            android:label="MYSQL TRIGGER" />
+        <activity
+            android:name=".revokeActivity"
+            android:exported="false"
+            android:label="MYSQL GRANT" />
+        <activity
+            android:name=".grantActivity"
+            android:exported="false"
+            android:label="MYSQL REVOKE" />
+        <activity
+            android:name=".clusornonActivity"
+            android:exported="false"
+            android:label="MYSQL CLUSTERED OR NON-CLUSTERED" />
+        <activity
+            android:name=".clusActivity"
+            android:exported="false"
+            android:label="MYSQL CLUSTERED" />
+        <activity
+            android:name=".indUniActivity"
+            android:exported="false"
+            android:label="MYSQL UNIQUE INDEX" />
+        <activity
+            android:name=".indShoActivity"
+            android:exported="false"
+            android:label="MYSQL SHOW INDEX" />
+        <activity
+            android:name=".indDroActivity"
+            android:exported="false"
+            android:label="MYSQL DROP INDEX" />
+        <activity
+            android:name=".indCreActivity"
+            android:exported="false"
+            android:label="MYSQL CREATE INDEX" />
+        <activity
+            android:name=".DatabCopActivity"
+            android:exported="false"
+            android:label="MYSQL COPY DATABASE" />
+        <activity
+            android:name=".DatabDroActivity"
+            android:exported="false"
+            android:label="MYSQL DROP DATABASE" />
+        <activity
+            android:name=".DatabShoActivity"
+            android:exported="false"
+            android:label="MYSQL SHOW DATABASE" />
+        <activity
+            android:name=".DatabSelActivity"
+            android:exported="false"
+            android:label="MYSQL SELECT DATABASE" />
+        <activity
+            android:name=".DatabCreActivity"
+            android:exported="false"
+            android:label="MYSQL CREATE DATABASE" />
+        <activity
+            android:name=".DatabseActivity"
+            android:exported="false"
+            android:label="MYSQL DATABASE" />
+        <activity
+            android:name=".BetweenActivity"
+            android:exported="false"
+            android:label="MYSQL BETWEEN" />
+        <activity
+            android:name=".IsNotNullActivity"
+            android:exported="false"
+            android:label="MYSQL IS NOT NULL" />
+        <activity
+            android:name=".IsNullActivity"
+            android:exported="false"
+            android:label="MYSQL IS NULL" />
+        <activity
+            android:name=".NotEqualActivity"
+            android:exported="false"
+            android:label="MYSQL NOT EQUL" />
+        <activity
+            android:name=".NotActivity"
+            android:exported="false"
+            android:label="MYSQL NOT" />
+        <activity
+            android:name=".ExistsActivity"
+            android:exported="false"
+            android:label="MYSQL EXISTS" />
+        <activity
+            android:name=".AnyActivity"
+            android:exported="false"
+            android:label="MYSQL ANY" />
+        <activity
+            android:name=".InActivity"
+            android:exported="false"
+            android:label="MYSQL IN" />
+        <activity
+            android:name=".LikeActivity"
+            android:exported="false"
+            android:label="MYSQL LIKE" />
+        <activity
+            android:name=".BooleanActivity"
+            android:exported="false"
+            android:label="MYSQL BOOLEAN" />
+        <activity
+            android:name=".AndOrActivity"
+            android:exported="false"
+            android:label="MYSQL AND OR" />
+        <activity
+            android:name=".AndActivity"
+            android:exported="false"
+            android:label="MYSQL AND" />
+        <activity
+            android:name=".OrActivity"
+            android:exported="false"
+            android:label="MYSQL OR" />
+        <activity
+            android:name=".SelectInsActivity"
+            android:exported="false"
+            android:label="INSERT INTO SELECT" />
+        <activity
+            android:name=".IgnoreInsActivity"
+            android:exported="false"
+            android:label="MYSQL INSERT IGNORE" />
+        <activity
+            android:name=".InsKeyActivity"
+            android:exported="false"
+            android:label="INSERT OR DELETE KEY UPDATE" />
+        <activity
+            android:name=".ReplaceActivity"
+            android:exported="false"
+            android:label="MYSQL REPLACE" />
+        <activity
+            android:name=".SelRecActivity"
+            android:exported="false"
+            android:label="MYSQL SELECT RECORD" />
+        <activity
+            android:name=".DelRecActivity"
+            android:exported="false"
+            android:label="MYSQL DELETE RECORD" />
+        <activity
+            android:name=".UpdateRecActivity"
+            android:exported="false"
+            android:label="MYSQL UPDATE RECORD" />
+        <activity
+            android:name=".InsertRecActivity"
+            android:exported="false"
+            android:label="MYSQL INSERT RECORD" />
+        <activity
+            android:name=".ConstriantActivity"
+            android:exported="false"
+            android:label="MYSQL CONSTRAINTS" />
+        <activity
+            android:name=".QuerieActivity"
+            android:exported="false"
+            android:label="QURIES" />
+        <activity
+            android:name=".viewActivity"
+            android:exported="false"
+            android:label="MYSQL VIEWS" />
+        <activity
+            android:name=".renameActivity"
+            android:exported="false"
+            android:label="MYSQL RENAME TABLE" />
+        <activity
+            android:name=".addcolActivity"
+            android:exported="false"
+            android:label="MYSQL ADD/DELETE" />
+        <activity
+            android:name=".repairActivity"
+            android:exported="false"
+            android:label="MYSQL REPAIR TABLE" />
+        <activity
+            android:name=".copyActivity"
+            android:exported="false"
+            android:label="MYSQL COPY TABLE" />
+        <activity
+            android:name=".temporaryActivity"
+            android:exported="false"
+            android:label="MYSQL TEMPORARY TABLE" />
+        <activity
+            android:name=".dropActivity"
+            android:exported="false"
+            android:label="MYSQL DROP TABLE" />
+        <activity
+            android:name=".describeActivity"
+            android:exported="false"
+            android:label="MYSQL DESCRIBE TABLE" />
+        <activity
+            android:name=".trunacteActivity"
+            android:exported="false"
+            android:label="MYSQL TRUNCATE TABLE" />
+        <activity
+            android:name=".showActivity"
+            android:exported="false"
+            android:label="MYSQL SHOW TABLE" />
+        <activity
+            android:name=".alterActivity"
+            android:exported="false"
+            android:label="MYSQL ALTER TABLE" />
+        <activity
+            android:name=".createActivity"
+            android:exported="false"
+            android:label="MYSQL CREATE TABLE" />
+        <activity
+            android:name=".MiscActivity"
+            android:exported="false"
+            android:label="MYSQL MISC" />
+        <activity
+            android:name=".functionActivity"
+            android:exported="false"
+            android:label="MYSQL FUNCTION" />
+        <activity
+            android:name=".triggerActivity"
+            android:exported="false"
+            android:label="MYSQL TRIGGERS" />
+        <activity
+            android:name=".keyActivity"
+            android:exported="false"
+            android:label="MYSQL KEYS" />
+        <activity
+            android:name=".joinActivity"
+            android:exported="false"
+            android:label="MYSQL JOINS" />
+        <activity
+            android:name=".conditionActivity"
+            android:exported="false"
+            android:label="MYSQL CONDITIONS" />
+        <activity
+            android:name=".privillegeActivity"
+            android:exported="false"
+            android:label="MYSQL PRIVILLEGES" />
+        <activity
+            android:name=".clausesActivity"
+            android:exported="false"
+            android:label="MYSQL CLAUSES" />
+        <activity
+            android:name=".indexeActivity"
+            android:exported="false"
+            android:label="MYSQL INDEXES" />
+        <activity
+            android:name=".QuriesActivity"
+            android:exported="false"
+            android:label="MYSQL QURIES" />
+        <activity
+            android:name=".TableActivity"
+            android:exported="false"
+            android:label="MYSQL TABLE-VIEWS" />
+        <activity
+            android:name=".ManagementActivity"
+            android:exported="false"
+            android:label="MYSQL MANAGEMENT" />
+        <activity
+            android:name=".installActivity"
+            android:exported="false"
+            android:label="MYSQL INSTALLATION" />
+        <activity
+            android:name=".variableActivity"
+            android:exported="false"
+            android:label="MYSQL VARIABLES" />
+        <activity
+            android:name=".datatypeActivity"
+            android:exported="false"
+            android:label="MYSQL DATA TYPES" />
+        <activity
+            android:name=".versionActivity"
+            android:exported="false"
+            android:label="MYSQL VERSIONS" />
+        <activity
+            android:name=".featureActivity"
+            android:exported="false"
+            android:label="MYSQL FEATURES" />
+        <activity
+            android:name=".Tutorial2Activity"
+            android:exported="false"
+            android:label="MYSQL TUTORIAL" />
+        <activity
+            android:name=".TutorialActivity"
+            android:exported="false"
+            android:label="TUTORIAL" />
+        <activity
+            android:name=".secondActivity"
+            android:exported="false"
+            android:label="MYSQL TEMPLATE" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

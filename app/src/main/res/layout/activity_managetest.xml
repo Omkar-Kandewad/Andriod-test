@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CCCCFF"
+    tools:context=".ManagetestActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Questions :"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"
+        android:id="@+id/total_question"
+        android:textColor="#03A9F4"
+        android:textSize="25dp">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/question"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/choice_layout"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:text="This will be the answer"
+        android:textAlignment="center"
+        android:textColor="#3F51B5"
+        android:textSize="15dp">
+
+    </TextView>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:id="@+id/choice_layout"
+        android:orientation="vertical">
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/ans_A"
+            android:layout_margin="5dp"
+            android:backgroundTint="#fff"
+            android:text="Ans A"
+            android:textColor="#9C27B0"
+            android:textStyle="bold">
+
+        </Button>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/ans_B"
+            android:layout_margin="5dp"
+            android:backgroundTint="#fff"
+            android:text="Ans B"
+            android:textColor="#9C27B0"
+            android:textStyle="bold">
+
+        </Button>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/ans_C"
+            android:layout_margin="5dp"
+            android:backgroundTint="#fff"
+            android:text="Ans C"
+            android:textColor="#9C27B0"
+            android:textStyle="bold">
+
+        </Button>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/ans_D"
+            android:layout_margin="5dp"
+            android:backgroundTint="#fff"
+            android:text="Ans D"
+            android:textColor="#9C27B0"
+            android:textStyle="bold">
+
+        </Button>
+
+    </LinearLayout>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:id="@+id/submit_btn"
+        android:layout_below="@id/choice_layout"
+        android:layout_centerInParent="true"
+        android:layout_margin="20dp">
+
+    </Button>
+
+
+</RelativeLayout>

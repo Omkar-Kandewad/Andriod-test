@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787440457797",
+    "project_id": "omkar-37748",
+    "storage_bucket": "omkar-37748.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787440457797:android:4961008db78d1c6a742b2c",
+        "android_client_info": {
+          "package_name": "com.om.god"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxCGpiRcSFzA_QjhdBTpPFDXsKHcuQ5KU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

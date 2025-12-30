@@ -1,0 +1,121 @@
+package com.om.god;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+import android.app.AlertDialog;
+import android.content.DialogInterface;
+import android.graphics.Color;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
+
+public class MainActivity2 extends AppCompatActivity implements View.OnClickListener {
+
+       TextView totalQuestionsTextview;
+       TextView questionTextview;
+       Button ansA,ansB,ansC,ansD,submitbtn;
+       int score=0;
+       int totalQuestion=questionanswer1.question.length;
+       int currentQuestionIndex=0;
+       String selectedAnswer="";
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main2);
+
+   totalQuestionsTextview=findViewById(R.id.total_question);
+   questionTextview=findViewById(R.id.question);
+   ansA=findViewById(R.id.ans_A);
+   ansB=findViewById(R.id.ans_B);
+   ansC=findViewById(R.id.ans_C);
+   ansD=findViewById(R.id.ans_D);
+   submitbtn=findViewById(R.id.submit_btn);
+
+        ansA.setOnClickListener(this);
+        ansB.setOnClickListener(this);
+        ansC.setOnClickListener(this);
+        ansD.setOnClickListener(this);
+        submitbtn.setOnClickListener(this);
+
+   totalQuestionsTextview.setText("Total Questions :"+totalQuestion);
+   loadNewQuestion();
+
+    }
+    public void onClick(View view){
+
+        ansA.setBackgroundColor(Color.WHITE);
+        ansB.setBackgroundColor(Color.WHITE);
+        ansC.setBackgroundColor(Color.WHITE);
+        ansD.setBackgroundColor(Color.WHITE);
+
+        Button clickButton=(Button) view;
+        if(clickButton.getId()==R.id.submit_btn){
+            if(selectedAnswer.equals(questionanswer1.correctAnswers[currentQuestionIndex])){
+                score++;
+            }
+            currentQuestionIndex++;
+            loadNewQuestion();
+        }else {
+            selectedAnswer=clickButton.getText().toString();
+            clickButton.setBackgroundColor(Color.MAGENTA);
+        }
+    }
+
+    void loadNewQuestion(){
+
+        if(currentQuestionIndex==totalQuestion){
+            finishquiz();
+            return;
+        }
+        questionTextview.setText(questionanswer1.question[currentQuestionIndex]);
+        ansA.setText(questionanswer1.choices[currentQuestionIndex][0]);
+        ansB.setText(questionanswer1.choices[currentQuestionIndex][1]);
+        ansC.setText(questionanswer1.choices[currentQuestionIndex][2]);
+        ansD.setText(questionanswer1.choices[currentQuestionIndex][3]);
+
+    }
+    void finishquiz(){
+        String passStatus="";
+        if(score>totalQuestion*0.60){
+            passStatus="passed";
+        }
+        else {
+            passStatus="failed";
+        }
+        new AlertDialog.Builder(this)
+                .setTitle(passStatus)
+                .setMessage("Score is "+score+" out of "+totalQuestion)
+                .setPositiveButton("Restart",((dialog, which) -> restartquiz()))
+                .setCancelable(false)
+                .show();
+    }
+    void restartquiz(){
+        score=0;
+        currentQuestionIndex=0;
+        loadNewQuestion();
+    }
+    public void onBackPressed() {
+        AlertDialog.Builder obj = new AlertDialog.Builder(this);
+        obj.setIcon(R.drawable.om).
+                setMessage("Do you want to exit ?").
+                setCancelable(false).
+                setPositiveButton("Yes", new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface dialog, int which) {
+                        finish();
+                    }
+                }).
+                setNegativeButton("No", new DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(DialogInterface dialog, int which) {
+                        dialog.cancel();
+                    }
+                });
+        AlertDialog a = obj.create();
+        a.setTitle("MYSQL");
+        a.show();
+    }
+}

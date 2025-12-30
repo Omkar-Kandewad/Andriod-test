@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".DelRecActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:background="#CCCCFF"
+        android:id="@+id/main">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MYSQL TUTORIAL"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B0B0B"
+            android:layout_marginLeft="10dp"/>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/main"
+        android:scrollbarSize="2dp">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="  ..DELETE..  "
+        android:textSize="20sp"
+        android:background="#F43D7B"
+        android:textColor="#fff"
+        android:textStyle="bold"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textColor="#090808"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:text="~ MySQL DELETE statement is used to remove records from the MySQL table that is no longer required in the database. ">
+
+    </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ It also allows us to delete more than one record from the table within a single query, which is beneficial while removing large numbers of records from a table. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ By using the delete statement, we can also remove data based on conditions.">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ Once we delete the records using this query, we cannot recover it. ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:text="Syntax :- ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    DELETE FROM table_name WHERE condition;  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#FF9800"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:text="Example :- ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="  Here, we are going to use the 'Employees' and 'Payment' tables for the demonstration of the DELETE statement. Suppose the Employees and Payment tables contain the following data:">
+
+        </TextView>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="100dp"
+            android:layout_marginTop="15dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/p3"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="    mysql> DELETE FROM Employees WHERE emp_id=107;  ">
+
+        </TextView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="#090808"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:text="~ After the execution of the query, it will return the output as below image. Once the record is deleted, verify the table using the SELECT statement:">
+
+        </TextView>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="100dp"
+            android:layout_marginTop="15dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/p4"/>
+</LinearLayout>
+    </ScrollView>
+</LinearLayout>
